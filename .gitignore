@@ -1,0 +1,11 @@
+# Compiled Java classes
+*.class
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+
+# macOS
+.DS_Store
